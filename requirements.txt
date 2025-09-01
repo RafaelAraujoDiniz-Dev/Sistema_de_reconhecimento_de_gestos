@@ -1,0 +1,15 @@
+
+# Core
+opencv-python>=4.8.0
+mediapipe>=0.10.14
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.7
+joblib>=1.2
+
+# Deep Learning
+# Se NÃO tem GPU/CUDA, este pacote padrão já funciona em CPU:
+tensorflow>=2.15
+# Caso prefira forçar CPU independente: use
+# tensorflow-cpu>=2.15

@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+models/
+logs/
+*.keras
+*.h5
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+*.pkl
+*.joblib
+
+# Data (keep raw local)
+data/processed/gestures.csv
